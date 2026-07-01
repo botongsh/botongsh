@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+    <url>
+        <loc>https://botongsh.com/</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://botongsh.com/"/>
+        <image:image>
+            <image:loc>https://botongsh.com/images/hero-home.png</image:loc>
+            <image:title>Botong Sihai — Global Property Management &amp; Privacy-First Mobile Apps</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://botongsh.com/services.html</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/services.html"/>
+        <image:image>
+            <image:loc>https://botongsh.com/images/hero-services.png</image:loc>
+            <image:title>Botong Sihai Services — Property &amp; Privacy-First Apps</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://botongsh.com/culture.html</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/culture.html"/>
+        <image:image>
+            <image:loc>https://botongsh.com/images/hero-culture.png</image:loc>
+            <image:title>Botong Sihai Corporate Culture</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://botongsh.com/news.html</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/news.html"/>
+        <image:image>
+            <image:loc>https://botongsh.com/images/hero-news.png</image:loc>
+            <image:title>News &amp; Insights from Botong Sihai</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://botongsh.com/contact.html</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/contact.html"/>
+        <image:image>
+            <image:loc>https://botongsh.com/images/hero-contact.png</image:loc>
+            <image:title>Contact Botong Sihai</image:title>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://botongsh.com/privacy.html</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>quarterly</changefreq>
+        <priority>0.4</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/privacy.html"/>
+    </url>
+
+    <url>
+        <loc>https://botongsh.com/terms.html</loc>
+        <lastmod>2026-06-30</lastmod>
+        <changefreq>quarterly</changefreq>
+        <priority>0.4</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://botongsh.com/terms.html"/>
+    </url>
+
+</urlset>
